@@ -1,0 +1,18 @@
+log_files:
+  - path: demo/app.log
+    entry_start:
+      - '^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}'
+    error_patterns:
+      - 'Exception'
+      - 'ERROR'
+      - 'FATAL'
+      - 'Traceback'
+
+github:
+  owner: your-github-user
+  repo: your-test-repo
+  token: ${GITHUB_TOKEN}
+
+anthropic:
+  api_key: ${ANTHROPIC_API_KEY}
+  model: claude-haiku-4-5
